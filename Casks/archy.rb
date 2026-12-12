@@ -1,5 +1,5 @@
 cask "archy" do
-  version "2.44.2"
+  version "2.44.3"
   name "Archy"
   desc "YAML processor"
   homepage "https://developer.genesys.cloud/devapps/archy/"
@@ -7,11 +7,11 @@ cask "archy" do
   artifact = on_system_conditional macos: "archy-macos.zip", linux: "archy-linux.zip"
 
   on_macos do
-    sha256 "85335dbd817cb11d440df0599413373d680daa813605b2c59a5c069a86124e1d"
+    sha256 "4abecdd2bb7361575ff175a065e1d13c972f369df7054a240d3d17cf47cf6012"
   end
 
   on_linux do
-    sha256 "193f81c20d052971483e8cb6dba1c0f392ebf1165422e9659abae66644e7445f"
+    sha256 "1a5801776354e06797ab9aa3fb22ad960f825363e555d2286cbff514770021ca"
   end
 
   url "https://sdk-cdn.mypurecloud.com/archy/#{version}/#{artifact}"
